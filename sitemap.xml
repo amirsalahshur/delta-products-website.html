@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+    <!-- Homepage - English -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=en</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.deltaww.ir/?lang=en"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+    </url>
+
+    <!-- Homepage - Persian -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=fa</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://www.deltaww.ir/?lang=en"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+    </url>
+
+    <!-- About Section - English -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=en#about</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#about"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#about"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- About Section - Persian -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=fa#about</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#about"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#about"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Products - English -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=en#products</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#products"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#products"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Products - Persian -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=fa#products</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#products"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#products"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Inverters - English -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=en#inverters</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#inverters"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#inverters"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Inverters - Persian -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=fa#inverters</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#inverters"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#inverters"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Servo Systems - English -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=en#servo</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#servo"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#servo"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Servo Systems - Persian -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=fa#servo</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#servo"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#servo"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- PLCs - English -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=en#plc</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#plc"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#plc"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- PLCs - Persian -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=fa#plc</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#plc"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#plc"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- HMI Panels - English -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=en#hmi</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#hmi"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#hmi"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- HMI Panels - Persian -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=fa#hmi</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#hmi"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#hmi"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Temperature Controllers - English -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=en#temperature</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#temperature"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#temperature"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Temperature Controllers - Persian -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=fa#temperature</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#temperature"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#temperature"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Power Supplies - English -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=en#power</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#power"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#power"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Power Supplies - Persian -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=fa#power</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#power"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#power"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Sensors - English -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=en#sensors</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#sensors"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#sensors"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Sensors - Persian -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=fa#sensors</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#sensors"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#sensors"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Training - English -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=en#training</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#training"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#training"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Training - Persian -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=fa#training</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#training"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#training"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Support - English -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=en#support</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#support"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#support"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Support - Persian -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=fa#support</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#support"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#support"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Warranty - English -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=en#warranty</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#warranty"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#warranty"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
+    <!-- Warranty - Persian -->
+    <url>
+        <loc>https://www.deltaww.ir/?lang=fa#warranty</loc>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://www.deltaww.ir/?lang=fa#warranty"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.deltaww.ir/?lang=en#warranty"/>
+        <lastmod>2025-06-01</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
+</urlset>

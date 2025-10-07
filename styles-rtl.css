@@ -1,0 +1,369 @@
+/**
+ * RTL (Right-to-Left) Styles for Persian Language
+ * Direction-aware CSS for bidirectional support
+ */
+
+/* Import Persian fonts */
+@import url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css');
+
+/* Root variables for RTL */
+:root[dir="rtl"] {
+    --text-align-start: right;
+    --text-align-end: left;
+    --float-start: right;
+    --float-end: left;
+    --border-start: border-right;
+    --border-end: border-left;
+}
+
+:root[dir="ltr"] {
+    --text-align-start: left;
+    --text-align-end: right;
+    --float-start: left;
+    --float-end: right;
+    --border-start: border-left;
+    --border-end: border-right;
+}
+
+/* Persian Font Family */
+[dir="rtl"] body,
+[dir="rtl"] * {
+    font-family: 'Vazirmatn', 'Tahoma', 'Iranian Sans', 'IRANSans', 'Samim', sans-serif;
+    letter-spacing: 0;
+}
+
+/* Ensure proper font rendering for Persian */
+[dir="rtl"] {
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Text alignment for RTL */
+[dir="rtl"] body {
+    text-align: right;
+}
+
+[dir="rtl"] .header-content,
+[dir="rtl"] .nav-container,
+[dir="rtl"] .container,
+[dir="rtl"] .section {
+    text-align: right;
+}
+
+/* Navigation RTL fixes */
+[dir="rtl"] .nav-container {
+    flex-direction: row-reverse;
+}
+
+/* Grid and Flexbox RTL */
+[dir="rtl"] .product-grid,
+[dir="rtl"] .contact-info {
+    direction: rtl;
+}
+
+/* List items RTL */
+[dir="rtl"] .feature-list li {
+    padding-right: 1.5rem;
+    padding-left: 0;
+}
+
+[dir="rtl"] .feature-list li:before {
+    right: 0;
+    left: auto;
+}
+
+/* Table RTL */
+[dir="rtl"] th,
+[dir="rtl"] td {
+    text-align: right;
+}
+
+/* Border directions for RTL */
+[dir="rtl"] .info-box,
+[dir="rtl"] .warning-box {
+    border-right: 4px solid #2a5298;
+    border-left: none;
+}
+
+[dir="rtl"] .warning-box {
+    border-right-color: #ff9800;
+}
+
+[dir="rtl"] .contact-card {
+    border-right: 4px solid #2a5298;
+    border-left: none;
+}
+
+/* Spec items RTL */
+[dir="rtl"] .spec-item {
+    flex-direction: row-reverse;
+}
+
+/* Button and link alignment */
+[dir="rtl"] .btn {
+    text-align: center;
+}
+
+/* Search box RTL */
+[dir="rtl"] .search-box input {
+    text-align: right;
+    direction: rtl;
+}
+
+/* Transform icons and arrows for RTL */
+[dir="rtl"] .arrow-icon,
+[dir="rtl"] .chevron-icon {
+    transform: scaleX(-1);
+}
+
+/* Number formatting - keep numbers LTR in RTL context */
+[dir="rtl"] .number,
+[dir="rtl"] .price,
+[dir="rtl"] .model-number,
+[dir="rtl"] .spec-value {
+    direction: ltr;
+    display: inline-block;
+}
+
+/* Table numbers should remain LTR */
+[dir="rtl"] table td:has(.number),
+[dir="rtl"] table .spec-value {
+    direction: ltr;
+    text-align: left;
+}
+
+/* Scrollbar RTL adjustment */
+[dir="rtl"] .nav-container {
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+/* Fix for overflow scrolling in RTL */
+[dir="rtl"] ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+[dir="rtl"] ::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+[dir="rtl"] ::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+/* Language switcher button */
+.language-switcher {
+    position: fixed;
+    top: 20px;
+    z-index: 1000;
+    display: flex;
+    gap: 0.5rem;
+    background: white;
+    padding: 0.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+[dir="ltr"] .language-switcher {
+    right: 20px;
+}
+
+[dir="rtl"] .language-switcher {
+    left: 20px;
+}
+
+.language-switcher button {
+    padding: 0.5rem 1rem;
+    border: 2px solid #1e3c72;
+    background: white;
+    color: #1e3c72;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s;
+    font-size: 0.9rem;
+    min-width: 60px;
+}
+
+.language-switcher button:hover {
+    background: #1e3c72;
+    color: white;
+}
+
+.language-switcher button.active {
+    background: #1e3c72;
+    color: white;
+}
+
+/* Smooth transition for direction changes */
+body,
+.section,
+.nav-container,
+.product-grid,
+.contact-info {
+    transition: all 0.3s ease;
+}
+
+/* Responsive adjustments for RTL */
+@media (max-width: 768px) {
+    [dir="rtl"] .nav-container {
+        flex-direction: row-reverse;
+    }
+
+    [dir="rtl"] .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .language-switcher {
+        top: 10px;
+    }
+
+    [dir="ltr"] .language-switcher {
+        right: 10px;
+    }
+
+    [dir="rtl"] .language-switcher {
+        left: 10px;
+    }
+
+    .language-switcher button {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.85rem;
+        min-width: 50px;
+    }
+}
+
+/* Print styles - keep LTR for technical specs */
+@media print {
+    [dir="rtl"] .spec-value,
+    [dir="rtl"] .model-number,
+    [dir="rtl"] table td {
+        direction: ltr;
+    }
+
+    .language-switcher {
+        display: none;
+    }
+}
+
+/* Animation for language switch */
+@keyframes fadeInContent {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.language-switching .section {
+    animation: fadeInContent 0.3s ease;
+}
+
+/* Typography adjustments for Persian */
+[dir="rtl"] h1 {
+    font-size: 2.3rem;
+    font-weight: 700;
+}
+
+[dir="rtl"] h2 {
+    font-size: 1.9rem;
+    font-weight: 700;
+}
+
+[dir="rtl"] h3 {
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+[dir="rtl"] h4 {
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+[dir="rtl"] p,
+[dir="rtl"] li {
+    line-height: 1.9;
+}
+
+/* Fix for mixed content (English text in Persian context) */
+[dir="rtl"] .mixed-content {
+    unicode-bidi: embed;
+}
+
+/* Ensure code and technical terms remain LTR */
+[dir="rtl"] code,
+[dir="rtl"] pre,
+[dir="rtl"] .technical-term,
+[dir="rtl"] .model-code {
+    direction: ltr;
+    display: inline-block;
+    unicode-bidi: embed;
+}
+
+/* Footer adjustments for RTL */
+[dir="rtl"] footer {
+    text-align: center;
+}
+
+[dir="rtl"] .contact-info {
+    direction: rtl;
+}
+
+/* Navigation scroll indicator adjustment */
+[dir="rtl"] .nav-container::after {
+    left: 0;
+    right: auto;
+}
+
+[dir="ltr"] .nav-container::after {
+    right: 0;
+    left: auto;
+}
+
+/* Accessibility improvements */
+[dir="rtl"] *:focus {
+    outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    [dir="rtl"] .info-box,
+    [dir="rtl"] .warning-box {
+        border-right-width: 6px;
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    [dir="rtl"] *,
+    [dir="rtl"] *::before,
+    [dir="rtl"] *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Dark mode support (future enhancement) */
+@media (prefers-color-scheme: dark) {
+    [dir="rtl"] .language-switcher {
+        background: #2a2a2a;
+    }
+
+    [dir="rtl"] .language-switcher button {
+        background: #2a2a2a;
+        color: #e0e0e0;
+        border-color: #4a4a4a;
+    }
+
+    [dir="rtl"] .language-switcher button:hover,
+    [dir="rtl"] .language-switcher button.active {
+        background: #1e3c72;
+        color: white;
+    }
+}
